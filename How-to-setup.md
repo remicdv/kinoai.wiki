@@ -9,6 +9,7 @@ Go to the repository.
 `cd kinoai`
 
 KinoAi work with Python3.7, P5.js, Django (a python library to develop web server)
+
 You need to have ffmpeg install on your system
 
 If necessary install virtualenv
