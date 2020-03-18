@@ -1,5 +1,6 @@
 # Index page
 
+![](wiki_images/index_page.png)
 
 # Video editing app
 
