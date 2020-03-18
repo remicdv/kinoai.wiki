@@ -1,4 +1,10 @@
-Installation guide.
+KinoAi work with Python3.7, P5.js, Django (a python library to develop web server)
+
+You need to have ffmpeg install on your system https://www.ffmpeg.org/download.html
+
+If you need to use the actor recognition system you have to install openpose on your system https://github.com/CMU-Perceptual-Computing-Lab/openpose
+
+Installation guide:
 
 Instructions for Building on Linux
 
@@ -7,10 +13,6 @@ Clone the repository.
 Go to the repository.
 
 `cd kinoai`
-
-KinoAi work with Python3.7, P5.js, Django (a python library to develop web server)
-
-You need to have ffmpeg install on your system
 
 If necessary install virtualenv
 
@@ -32,7 +34,7 @@ Applies the data base migrations
 
 `python3.7 manage.py migrate`
 
-Run the server
+Run the django server
 
 `python3.7 manage.py runserver`
 
