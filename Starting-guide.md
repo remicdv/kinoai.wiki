@@ -1,6 +1,9 @@
 # Index page
 
+
 # Video editing app
+
+In this section we are presenting the video editing interface of KinoAi.
 
 ##   Tracklets annotation
 
