@@ -1,6 +1,6 @@
 # Index page
 
-![](../master/wiki_images/index_page.png)
+![](../wiki_images/index_page.png)
 
 # Video editing app
 
@@ -13,3 +13,8 @@ In this section we are presenting the video editing interface of KinoAi.
 ##   Video editing timeline
 
 ##   Note book visualisation
+
+# Corpus app
+
+# Noting app
+
