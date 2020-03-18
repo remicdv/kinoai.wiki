@@ -14,7 +14,11 @@ In this section we are presenting the video editing interface of KinoAi.
 
 ##   Note book visualisation
 
+# Illustrated note book
+
 # Corpus app
 
 # Noting app
+
+
 
