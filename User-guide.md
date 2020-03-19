@@ -1,6 +1,6 @@
 # Index page
 
-[[kinoai/wiki_images/index_page.png]]
+[[https://www.google.com/url?sa=i&url=https%3A%2F%2Fdeveloper.mozilla.org%2Ffr%2Fdocs%2FWeb%2FHTML%2FElement%2FImg&psig=AOvVaw1BDN_iij0YJmfo_owH7XjV&ust=1584711925368000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCNCz9YzWpugCFQAAAAAdAAAAABAE]]
 
 # Video editing app
 
