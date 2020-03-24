@@ -7,8 +7,8 @@
 # Video editing app
 
 In this section we are presenting the video editing interface of KinoAi.
-[[https://github.com/remicdv/kinoai/blob/master/wiki_images/videos_edit_no_timeline.jpg]]
-[[https://github.com/remicdv/kinoai/blob/master/wiki_images/videos_edit_act_timeline.jpg]]
+[[https://github.com/remicdv/kinoai/blob/master/wiki_images/video_edit_no_timeline.jpg]]
+[[https://github.com/remicdv/kinoai/blob/master/wiki_images/video_edit_act_timeline.jpg]]
 
 ##   Tracklets annotation
 [[https://github.com/remicdv/kinoai/blob/master/wiki_images/tracklets_annotation.jpg]]
