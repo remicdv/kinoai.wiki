@@ -25,11 +25,17 @@ Présentation interface avec timelines des acteurs
 ##   Outil d'annotation de tracklets
 
 Comment assigner une tracklet à un acteur
+
 [[https://github.com/remicdv/kinoai/blob/master/wiki_images/tracklets_annotation_fr.jpg]]
+
 ##   Création de plans
+
 <img src="https://github.com/remicdv/kinoai/blob/master/wiki_images/create_rush_fr.jpg">
+
 ##   Interface de montage
+
 <img src="https://github.com/remicdv/kinoai/blob/master/wiki_images/montage.jpg">
+
 ##   Visualisation en carnet
 
 ##  Création de partition
