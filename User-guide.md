@@ -3,19 +3,20 @@
 ( French version below )
 
 # Index page
+<img src="https://github.com/remicdv/kinoai/blob/master/wiki_images/index_page.png" width="60%">
+<img src="https://github.com/remicdv/kinoai/blob/master/wiki_images/index_project_info.jpg" width="60%">
+<img src="https://github.com/remicdv/kinoai/blob/master/wiki_images/videos_part.jpg" width="60%">
 
-[[https://github.com/remicdv/kinoai/blob/master/wiki_images/index_page.png]]
-[[https://github.com/remicdv/kinoai/blob/master/wiki_images/index_project_info.jpg]]
-[[https://github.com/remicdv/kinoai/blob/master/wiki_images/videos_part.jpg]]
 
 # Video editing app
 
 In this section we are presenting the video editing interface of KinoAi.
-[[https://github.com/remicdv/kinoai/blob/master/wiki_images/video_edit_no_timeline.jpg]]
-[[https://github.com/remicdv/kinoai/blob/master/wiki_images/video_edit_act_timeline.jpg]]
+<img src="https://github.com/remicdv/kinoai/blob/master/wiki_images/video_edit_no_timeline.jpg" width="60%">
+<img src="https://github.com/remicdv/kinoai/blob/master/wiki_images/video_edit_act_timeline.jpg" width="60%">
 
 ##   Tracklets annotation
-[[https://github.com/remicdv/kinoai/blob/master/wiki_images/tracklets_annotation.jpg]]
+<img src="https://github.com/remicdv/kinoai/blob/master/wiki_images/tracklets_annotation.jpg" width="60%">
+
 ##   Creation shots
 
 ##   Video editing timeline
@@ -34,17 +35,24 @@ In this section we are presenting the video editing interface of KinoAi.
 
 # Page d'accueil
 
+Sur la page d'accueil de KinoAi vous avez accé à tous les projets créés. Chaque projet est lié à un spectacle et une compagnie. 
 [[https://github.com/remicdv/kinoai/blob/master/wiki_images/index_page_fr.jpg]]
 [[https://github.com/remicdv/kinoai/blob/master/wiki_images/index_project_info_fr.jpg]]
 [[https://github.com/remicdv/kinoai/blob/master/wiki_images/videos_part_fr.jpg]]
 
 # Outil d'édition de vidéo
 
-Dans cette section on va présenter l'interface d'édition de vidéo de KinoAi.
+Dans cette section on va présenter l'interface d'édition de vidéo de KinoAi. C'est sur cette interface que sont rassemblées les différents outils d'édition. 
+
+Présentation interface de base
 [[https://github.com/remicdv/kinoai/blob/master/wiki_images/video_edit_no_timeline_fr.jpg]]
+
+Présentation interface avec timelines des acteurs
 [[https://github.com/remicdv/kinoai/blob/master/wiki_images/video_edit_act_timeline_fr.jpg]]
 
 ##   Outil d'annotation de tracklets
+
+Comment assigner une tracklet à un acteur
 [[https://github.com/remicdv/kinoai/blob/master/wiki_images/tracklets_annotation_fr.jpg]]
 ##   Création de plans
 
