@@ -1,4 +1,15 @@
 Onglet Preparation
 
-# Créer un plan
+# Annoter une tracklet
 
+# Créer une timeline
+
+# Annoter un état
+
+# Annoter une action
+
+# Afficher la liste des tracklets
+
+# Supprimer une timeline
+
+# Créer une box de detection pour un acteur
