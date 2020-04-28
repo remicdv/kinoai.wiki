@@ -2,4 +2,4 @@ onglet cadrage
 
 # Créer un plan
 
-# Créer plan nécessaire au split screen
+# Créer plan nécessaire au partage d'écran
