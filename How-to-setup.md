@@ -6,9 +6,11 @@ You need to have ffmpeg install on your system https://www.ffmpeg.org/download.h
 
 If you need to use the actor recognition system you have to install openpose on your system https://github.com/CMU-Perceptual-Computing-Lab/openpose
 
-## Installation guide
+You have to set 
 
-Instructions for Building on Linux
+## Installation guide on Linux/MacOS
+
+Instructions for building 
 
 Clone the repository.
 
@@ -32,6 +34,10 @@ Using pip install the required libraries with the requirements.txt file
 
 `python3.7 -m pip install -r requirements.txt`
 
+Create a Django superuser
+
+`python3.7 manage.py createsuperuser`
+
 Applies the data base migrations
 
 `python3.7 manage.py migrate`
@@ -42,6 +48,8 @@ Run the django server
 
 Open your web browser and go to 127.0.0.1:8000
 
-Create a project name example
+Connect to the application with your user account.
 
-Copy the folder suspi of example_project/suspi to media/kino_app/data/example
+Create a project name example.
+
+Copy the folder suspi of example_project/suspi to media/kino_app/data/example.
