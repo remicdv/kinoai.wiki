@@ -41,3 +41,7 @@ Run the django server
 `python3.7 manage.py runserver`
 
 Open your web browser and go to 127.0.0.1:8000
+
+Create a project name example
+
+Copy the folder suspi of example_project/suspi to media/kino_app/data/example
