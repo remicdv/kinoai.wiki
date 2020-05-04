@@ -6,7 +6,7 @@ You need to have ffmpeg install on your system https://www.ffmpeg.org/download.h
 
 If you need to use the actor recognition system you have to install openpose on your system https://github.com/CMU-Perceptual-Computing-Lab/openpose
 
-You have to set 
+You have to define a variable OPP_BINARY which is the path to the openpose.bin binary by default ~/openpose/build/examples/openpose/openpose.bin and a variable MODEL_FOLDER which is the the path to the openpose model by default ~/openpose/models/
 
 ## Installation guide on Linux/MacOS
 
