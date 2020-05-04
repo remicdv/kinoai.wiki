@@ -1,6 +1,12 @@
 ## Prerequisites
 
-KinoAi work with Python3.7, P5.js, Django (a python library to develop web server)
+KinoAi work with Python3.7, Django (a python library to develop web server)
+
+The main part of KinoAi is develop in Javascript.
+
+The user interface is design with P5.js an opensource Javascript library designed for creative coding https://p5js.org/.
+
+To interact with the server we use Jquery https://api.jquery.com/
 
 You need to have ffmpeg install on your system https://www.ffmpeg.org/download.html
 
