@@ -1,10 +1,12 @@
+## Prerequisites
+
 KinoAi work with Python3.7, P5.js, Django (a python library to develop web server)
 
 You need to have ffmpeg install on your system https://www.ffmpeg.org/download.html
 
 If you need to use the actor recognition system you have to install openpose on your system https://github.com/CMU-Perceptual-Computing-Lab/openpose
 
-Installation guide:
+## Installation guide
 
 Instructions for Building on Linux
 
@@ -26,7 +28,7 @@ Active the virtual environment.
 
 `source kinoaienv/bin/activate`
 
-Install the required libraries with the requirements.txt file
+Using pip install the required libraries with the requirements.txt file
 
 `python3.7 -m pip install -r requirements.txt`
 
